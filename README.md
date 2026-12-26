@@ -114,6 +114,53 @@ You opened it. Good, curiosity is how bugs get found. I've debugged more `NaN` v
 
 </details>
 
+## 🔍 Look under the hood
+
+<details><summary><b>🩺 How CareStream raises an alert</b></summary>
+
+```mermaid
+flowchart LR
+    A[Device reading] --> B[Ingest API] --> C[Risk rules] --> D{Vital got worse?}
+    D -- Yes --> E[Alert the staff]
+    C --> F[Live dashboard]
+```
+</details>
+
+<details><summary><b>💧 How INGRES answers a question</b></summary>
+
+```mermaid
+flowchart LR
+    A[CGWB reports] --> B[(ChromaDB)]
+    Q[Your question] --> B
+    B --> C[Gemini] --> D[Answer with sources]
+```
+</details>
+
+<details><summary><b>🛡️ How PatchForge handles code</b></summary>
+
+```mermaid
+flowchart LR
+    A[Developer agent] --> B[Auditor agent] --> C[Patcher agent] --> D[Git agent]
+```
+</details>
+
+## 🧭 Who's visiting?
+
+<details><summary><b>👩‍💼 I'm a recruiter</b></summary><br>
+
+Start with the <a href="https://patchforge-ai.vercel.app/">PatchForge demo</a>, then connect on <a href="https://www.linkedin.com/in/aastha-mahajan-44375b326/">LinkedIn</a>.
+</details>
+
+<details><summary><b>👩‍💻 I'm a developer</b></summary><br>
+
+Read the <a href="https://github.com/aasthamahajan19/carestream">CareStream code</a> and tell me what you'd improve.
+</details>
+
+<details><summary><b>👀 I'm just curious</b></summary><br>
+
+Ask the <a href="https://ingres-chatbot-c9yq.onrender.com/">groundwater chatbot</a> something. It may take a moment to wake up.
+</details>
+
 ## 🎮 Play a round
 
 **Can you spot the bug?**
