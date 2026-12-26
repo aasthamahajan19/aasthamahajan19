@@ -32,6 +32,8 @@ Ask questions about India's groundwater data in natural language.
 
 `RAG` `LangChain` `Gemini`
 
+**[▶ Try it live](https://ingres-chatbot-c9yq.onrender.com/)**
+
 </td>
 </tr>
 <tr>
@@ -41,6 +43,8 @@ Ask questions about India's groundwater data in natural language.
 A multi-agent pipeline that reviews code for security issues and proposes fixes.
 
 `Gemini` `React` `Python`
+
+**[▶ Try it live](https://patchforge-ai.vercel.app/)**
 
 </td>
 <td width="50%" valign="top">
@@ -109,6 +113,38 @@ NLP and intelligent systems · system design · deployment · cloud · open sour
 You opened it. Good, curiosity is how bugs get found. I've debugged more `NaN` values than I care to admit.
 
 </details>
+
+## 🎮 Play a round
+
+**Can you spot the bug?**
+
+```python
+def add_reading(value, history=[]):
+    history.append(value)
+    return history
+```
+
+<details><summary>🅰️ <code>append</code> returns nothing</summary><br>❌ True, but the function returns <code>history</code>, so that's fine. Try another.</details>
+<details><summary>🅱️ The default list is shared between calls</summary><br>✅ Correct! Use <code>history=None</code> and create the list inside the function.</details>
+<details><summary>🅲 <code>value</code> has no type hint</summary><br>❌ Nice to have, but not a bug. Try another.</details>
+
+**What does <code>0.1 + 0.2 == 0.3</code> return in Python?**
+
+<details><summary>Reveal the answer</summary><br><code>False</code>. Floating-point numbers aren't exact, so use <code>math.isclose()</code>.</details>
+
+## 🗺️ How I build
+
+```mermaid
+flowchart LR
+    A[💡 Idea] --> B[🔍 Research] --> C[🧠 Design] --> D[💻 Build] --> E{🧪 Works?}
+    E -- No --> F[🐛 Debug] --> D
+    E -- Yes --> G[🚀 Ship]
+```
+
+## 💬 Leave your mark
+
+[![Say hi](https://img.shields.io/badge/👋_Sign_my_guestbook-open_an_issue-8b5cf6?style=for-the-badge)](https://github.com/aasthamahajan19/aasthamahajan19/issues/new?title=Hi+Aastha!&body=Tell+me+what+you+are+building)
+[![Idea](https://img.shields.io/badge/💡_Suggest_a_project-share_an_idea-f59e0b?style=for-the-badge)](https://github.com/aasthamahajan19/aasthamahajan19/issues/new?title=Project+idea:&body=What+problem+should+it+solve)
 
 ## 🛠️ Toolbox
 
